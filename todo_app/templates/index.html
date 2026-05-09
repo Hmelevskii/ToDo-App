@@ -1,0 +1,13 @@
+<h1>todo_app</h1>
+
+<a href="/add/">Add Task</a>
+<hr>
+{% for task in object_list %}
+<p>
+
+    {{ task.title }}
+    <a href="/edit/{{ task.id }}/">Edit</a>
+    <a href="/delete/{{ task.id }}/">Delete</a>
+
+</p>
+{% endfor %}
